@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shivamraghuwanshi6/LeetCode-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/shivamraghuwanshi6/LeetCode-Journey/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/shivamraghuwanshi6/LeetCode-Journey/tree/master/0033-search-in-rotated-sorted-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/shivamraghuwanshi6/LeetCode-Journey/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shivamraghuwanshi6/LeetCode-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/shivamraghuwanshi6/LeetCode-Journey/tree/master/0031-next-permutation) |
 | [0344-reverse-string](https://github.com/shivamraghuwanshi6/LeetCode-Journey/tree/master/0344-reverse-string) |
+| [0977-squares-of-a-sorted-array](https://github.com/shivamraghuwanshi6/LeetCode-Journey/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
 | ------- |
@@ -120,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/shivamraghuwanshi6/LeetCode-Journey/tree/master/0032-longest-valid-parentheses) |
+## Sorting
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/shivamraghuwanshi6/LeetCode-Journey/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
